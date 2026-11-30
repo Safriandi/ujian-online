@@ -982,12 +982,14 @@
     // 1. INISIALISASI FIREBASE & AUTENTIKASI (MEMATUHI ATURAN PATH & AUTH)
     // =========================================================================
     const appId = typeof __app_id !== 'undefined' && __app_id ? __app_id : 'default-app-id';
-    let firebaseConfig = null;
-    try {
-      firebaseConfig = typeof __firebase_config !== 'undefined' && __firebase_config ? JSON.parse(__firebase_config) : null;
-    } catch (e) {
-      console.error("Gagal mem-parsing konfigurasi Firebase:", e);
-    }
+    const firebaseConfig = {
+      apiKey: "AIzaSyDKm6Cuz4HfCrVgH3gZkVaGQCfwZwtZ7OY",
+      authDomain: "portal-ujian-kampus.firebaseapp.com",
+      projectId: "portal-ujian-kampus",
+      storageBucket: "portal-ujian-kampus.firebasestorage.app",
+      messagingSenderId: "955667824672",
+      appId: "1:955667824672:web:f6479045628ced0efb7c45"
+    };
 
     let app = null;
     let auth = null;
